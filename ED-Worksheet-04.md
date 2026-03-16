@@ -65,6 +65,8 @@ Product Architecture
 <div class="container">
 
 <h2>Activity 2.1 – Functional Clustering</h2>
+<img width="1394" height="677" alt="image" src="https://github.com/user-attachments/assets/47c676b3-7cb1-4450-833f-7ab8ae1d861f" />
+
 
 <table>
 
