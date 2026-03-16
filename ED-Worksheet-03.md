@@ -183,7 +183,6 @@ img{
 
 </table>
 
-
 <h2>Task 3 – Justification for Scores</h2>
 
 <table>
@@ -191,9 +190,11 @@ img{
 <tr>
 <th>Design No</th>
 <th>Objective</th>
-<th>Score</th>
+<th>Score Allocated</th>
 <th>Justification</th>
 </tr>
+
+<!-- Design 1 -->
 
 <tr>
 <td>1</td>
@@ -206,7 +207,7 @@ img{
 <td>1</td>
 <td>Portability</td>
 <td>+</td>
-<td>Compact structure makes the system easier to move.</td>
+<td>Easier to move due to compact structure.</td>
 </tr>
 
 <tr>
@@ -220,31 +221,179 @@ img{
 <td>1</td>
 <td>Scanning accuracy</td>
 <td>++</td>
-<td>Laser projection and stereo cameras provide high precision scanning.</td>
+<td>Combination of laser line projection and stereo cameras provides higher precision.</td>
 </tr>
 
 <tr>
 <td>1</td>
 <td>Cost</td>
 <td>0</td>
-<td>Comparable to other designs.</td>
+<td>Comparable to the second design.</td>
+</tr>
+
+
+<!-- Design 2 -->
+
+<tr>
+<td>2</td>
+<td>Stability of system</td>
+<td>Datum</td>
+<td>Moderate stability with balanced structural support.</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>Portability</td>
+<td>Datum</td>
+<td>Medium size structure allows reasonable portability.</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>Quality of 3D image</td>
+<td>Datum</td>
+<td>Dual stereo cameras provide standard image quality.</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>Scanning accuracy</td>
+<td>Datum</td>
+<td>Laser line and stereo cameras provide basic scanning accuracy.</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>Cost</td>
+<td>Datum</td>
+<td>Moderate cost design.</td>
+</tr>
+
+
+<!-- Design 3 -->
+
+<tr>
+<td>3</td>
+<td>Stability of system</td>
+<td>-</td>
+<td>Scissor lift mechanism causes unstable positioning.</td>
 </tr>
 
 <tr>
 <td>3</td>
-<td>Stability</td>
+<td>Portability</td>
 <td>-</td>
-<td>Scissor lift mechanism reduces stability.</td>
+<td>Complex mechanisms reduce portability.</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>Quality of 3D image</td>
+<td>+</td>
+<td>White light projection improves object detail capture.</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>Scanning accuracy</td>
+<td>+</td>
+<td>Multiple sensors and camera placement increase accuracy.</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>Cost</td>
+<td>-</td>
+<td>Additional mechanisms increase cost.</td>
+</tr>
+
+
+<!-- Design 4 -->
+
+<tr>
+<td>4</td>
+<td>Stability of system</td>
+<td>+</td>
+<td>Good mechanical support improves stability.</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>Portability</td>
+<td>+</td>
+<td>Compact base improves portability.</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>Quality of 3D image</td>
+<td>0</td>
+<td>Similar image quality to Design 2.</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>Scanning accuracy</td>
+<td>0</td>
+<td>Scanning accuracy similar to Design 2.</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>Cost</td>
+<td>0</td>
+<td>Uses simple mechanical components.</td>
+</tr>
+
+
+<!-- Design 5 -->
+
+<tr>
+<td>5</td>
+<td>Stability of system</td>
+<td>0</td>
+<td>Stable positioning enables reliable scanning.</td>
+</tr>
+
+<tr>
+<td>5</td>
+<td>Portability</td>
+<td>0</td>
+<td>Tripod stand and extra elements increase size.</td>
+</tr>
+
+<tr>
+<td>5</td>
+<td>Quality of 3D image</td>
+<td>+</td>
+<td>Advanced sensing improves image quality.</td>
+</tr>
+
+<tr>
+<td>5</td>
+<td>Scanning accuracy</td>
+<td>+</td>
+<td>Laser sensors, DMD and cameras provide high precision scanning.</td>
 </tr>
 
 <tr>
 <td>5</td>
 <td>Cost</td>
 <td>--</td>
-<td>Advanced sensors and cameras increase the overall cost.</td>
+<td>DMD, infrared cameras and advanced sensors increase cost.</td>
 </tr>
 
 </table>
+
+
+
+
+
+
+
+
+
+
 
 
 <h2>Task 2 – Design Concepts</h2>
