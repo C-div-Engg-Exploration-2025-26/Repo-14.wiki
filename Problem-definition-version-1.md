@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>3D Scanner Constraints</title>
+<title>3D Scanner Objectives</title>
 
 <style>
 body{
-    margin:0;
     font-family: Arial, sans-serif;
+    margin:0;
     background:#f4f4f4;
 }
 
@@ -17,7 +17,7 @@ body{
     color:white;
     text-align:center;
     padding:30px;
-    font-size:30px;
+    font-size:28px;
     font-weight:bold;
 }
 
@@ -38,12 +38,12 @@ table{
     width:100%;
     border-collapse:collapse;
     margin-top:20px;
-    font-size:18px;
 }
 
 th,td{
     border:1px solid #ccc;
     padding:10px;
+    font-size:17px;
 }
 
 th{
@@ -56,7 +56,7 @@ th{
 <body>
 
 <div class="header">
-**problem definition 1-version**
+**Problem definition version 1**
 </div>
 
 <div class="container">
@@ -72,56 +72,42 @@ better scanning of objects from all sides.
 
 <tr>
 <th>Sl No</th>
-<th>Constraint</th>
-<th>Value</th>
+<th>Objective</th>
 </tr>
 
 <tr>
 <td>1</td>
-<td>Maximum object weight</td>
-<td>Up to 500 g</td>
+<td>Develop a semi-automatic 3D scanner machine</td>
 </tr>
 
 <tr>
 <td>2</td>
-<td>Machine size</td>
-<td>1.5 × 1.5 feet</td>
+<td>Ensure the machine is eco-friendly</td>
 </tr>
 
 <tr>
 <td>3</td>
-<td>Budget</td>
-<td>Up to 2000 Rs</td>
+<td>Make the machine portable for easy use</td>
 </tr>
 
 <tr>
 <td>4</td>
-<td>Maximum object size</td>
-<td>20 cm</td>
+<td>Integrate sensors for improved scanning</td>
 </tr>
 
 <tr>
 <td>5</td>
-<td>Number of objects scanned at once</td>
-<td>1</td>
+<td>Use battery as the main power source</td>
 </tr>
 
 <tr>
 <td>6</td>
-<td>Camera resolution</td>
-<td>Minimum 12 MP</td>
+<td>Include a rotating base to scan objects from all sides</td>
 </tr>
 
 <tr>
 <td>7</td>
-<td>Scanning accuracy</td>
-<td>Up to 1 mm</td>
-</tr>
-
-<tr>
-<td>8</td>
-<td>Scanning time per object</td>
-<td>2–3 minutes</td>
+<td>Enable scanning of plastic, clay and small idols</td>
 </tr>
 
 </table>
