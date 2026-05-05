@@ -41,7 +41,8 @@
 <img width="749" height="462" alt="image" src="https://github.com/user-attachments/assets/dd82ddd5-ed00-47e0-93f3-38625514e8e9" />
 
 # Whole Assembly
-<img width="1343" height="784" alt="image" src="https://github.com/user-attachments/assets/80d64f86-d5e3-4922-81ca-3623cafb4f58" />
+<img width="1920" height="1080" alt="Screenshot (106)" src="https://github.com/user-attachments/assets/af45c7d3-642d-4a72-934f-0ed4abd61c22" />
+
 
 
 
